@@ -12,9 +12,7 @@ RequestSignIn
 #### 2. การค้นหา Product  
 
 Product ประกอบด้วย 
-| Product Id | Product Name | price | brand | 
-|-------------| ------------- | ------------- | ------------- |  
-| 1 | Product Name | price | brand |
+ 
 
  > ##### ค้นหา Product ด้วย Keyword :   **AAA**
 
