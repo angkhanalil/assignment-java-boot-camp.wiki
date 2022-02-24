@@ -20,6 +20,9 @@ RequestSignIn
    "password" :"123"
 }
  ```
+
+User not found
+
 #### 2. การค้นหา Product  
 
 Product ประกอบด้วย 
