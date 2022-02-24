@@ -3,28 +3,119 @@
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
-
+ ```json
+{
+    "id": 1,
+    "username": "abc@gmail.com",
+    "password": "1234",
+    "firstname": "Angkhana",
+    "lastname": "Lila",
+    "phoneno": "0999999999",
+    "customerAddress": []
+}
+ ```
 RequestSignIn
-`{
+ ```json{
    "email":"abc@gmail.com",
    "password" :"123"
-}`
+}
+ ```
 #### 2. การค้นหา Product  
 
 Product ประกอบด้วย 
- 
+
+ ```json[
+  {
+    "productid": 1,
+    "price": 1792.0,
+    "sellprice": null,
+    "productDetails": "Despite their history on the tennis courts, you don't need a racket and short shorts to appreciate the clean-cut style of the adidas Stan Smith trainer.",
+    "brand": "adidas",
+    "productName": "adidas ORIGINALS Stan Smith Shoes Women White",
+    "category": "shoes",
+    "sku": ""
+  },
+  {
+    "productid": 2,
+    "price": 2576.0,
+    "sellprice": null,
+    "productDetails": "Continue the NMD legacy in these adidas NMD_R1 Shoes",
+    "brand": "adidas",
+    "productName": "adidas ORIGINALS NMD_R1",
+    "category": "shoes",
+    "sku": "2282329674_TH-7670241944"
+  },
+  {
+    "productid": 3,
+    "price": 603.0,
+    "sellprice": null,
+    "productDetails": "Nike Unisex Sportswear Tie-Dye Bucket Hat - Black",
+    "brand": "Nike",
+    "productName": "Nike Unisex Sportswear Tie-Dye Bucket Hat - Black",
+    "category": "Hats & Caps",
+    "sku": "2393636799_TH-8154833598"
+  },
+  {
+    "productid": 4,
+    "price": 2160.0,
+    "sellprice": null,
+    "productDetails": " MARK GONZALES  รุ่น ANGEL WAPPEN LONG SLEEVE T-SHIRT",
+    "brand": "ALAND",
+    "productName": "ALAND เสื้อ MARK GONZALES รุ่น ANGEL WAPPEN LONG SLEEVE T-SHIRT",
+    "category": "Sweaters",
+    "sku": "2322454554_TH-7846618238"
+  },
+  {
+    "productid": 5,
+    "price": 2750.0,
+    "sellprice": null,
+    "productDetails": "3.3 FIELD TRIP, ANOTHER A, AGOOD, FENNEC, BAD IN BAD, BAGGU, CHUCK, CLOTTY",
+    "brand": "ALAND",
+    "productName": "ALAND เสื้อ BAD IN BAD รุ่น FAT LOGO SWEAT SHIRT KNIT PULL OVER",
+    "category": "Sweaters",
+    "sku": "2676542336_TH-9639619841"
+  }
+]
+```
 
  > ##### ค้นหา Product ด้วย Keyword :   **Adidas**
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/productname/Adidas | Search by Name | "Adidas"||
-
+```json
+[
+    {
+        "productid": 1,
+        "productname": "adidas ORIGINALS Stan Smith Shoes Women White",
+        "price": 1792.0,
+        "sellprice": 1792.0
+    },
+    {
+        "productid": 2,
+        "productname": "adidas ORIGINALS NMD_R1",
+        "price": 2576.0,
+        "sellprice": 2576.0
+    }
+]
+```
  >  ##### Show Product Detail ด้วย Id :   **1**
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/1| Show Product Details | 1 ||
+```json
+{
+    "productid": 1,
+    "price": 1792.0,
+    "sellprice": null,
+    "productDetails": "Despite their history on the tennis courts, you don't need a racket and short shorts to appreciate the clean-cut style of the adidas Stan Smith trainer.",
+    "brand": "adidas",
+    "productName": "adidas ORIGINALS Stan Smith Shoes Women White",
+    "category": "shoes",
+    "sku": ""
+}
+```
 
 #### 3. Add to Cart
 
