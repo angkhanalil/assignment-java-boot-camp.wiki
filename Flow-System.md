@@ -3,7 +3,23 @@
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
- ```json
+
+<details>
+  <summary>RequestSignIn</summary>
+ 
+ ```json 
+   {
+   "email":"abc@gmail.com",
+   "password" :"123"
+   }
+   ```
+  
+</details>
+
+<details>
+  <summary>Output Customer</summary>
+ 
+  ```json
 {
     "id": 1,
     "username": "abc@gmail.com",
@@ -13,21 +29,22 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
     "phoneno": "0999999999",
     "customerAddress": []
 }
- ```
-RequestSignIn
- ```json{
-   "email":"abc@gmail.com",
-   "password" :"123"
-}
- ```
+ ```  
+</details>
 
-User not found
+<details>
+  <summary>Customer Not Found!!!</summary>
+       ` User not found  `
+</details>
+
 
 #### 2. การค้นหา Product  
-
-Product ประกอบด้วย 
-
- ```json[
+ 
+<details>
+  <summary>Products ประกอบด้วย</summary>
+ 
+  ```json
+ [
   {
     "productid": 1,
     "price": 1792.0,
@@ -79,8 +96,10 @@ Product ประกอบด้วย
     "sku": "2676542336_TH-9639619841"
   }
 ]
-```
-
+ 
+ ```  
+</details>
+ 
  > ##### ค้นหา Product ด้วย Keyword :   **Adidas**
 
 | Method  | URL  | Description | Input | Output |
@@ -107,7 +126,11 @@ GET| /product/productname/Adidas | Search by Name | "Adidas"||
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/1| Show Product Details | 1 ||
-```json
+
+<details>
+  <summary>Result  </summary>
+ 
+ ```json
 {
     "productid": 1,
     "price": 1792.0,
@@ -118,7 +141,10 @@ GET| /product/1| Show Product Details | 1 ||
     "category": "shoes",
     "sku": ""
 }
-```
+ ```
+  
+</details>
+
 
 #### 3. Add to Cart
 
