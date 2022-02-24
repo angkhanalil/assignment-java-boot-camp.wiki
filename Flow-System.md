@@ -2,8 +2,13 @@
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /customer/SignIn  | SignIn with Email |||
+GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
 
+RequestSignIn
+`{
+   "email":"abc@gmail.com",
+   "password" :"123"
+}`
 #### 2. การค้นหา Product  
 
 Product ประกอบด้วย 
