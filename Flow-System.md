@@ -103,11 +103,11 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
  ```  
 </details>
  
- > ##### ค้นหา Product ด้วย Keyword :   **Adidas**
+ > ##### ค้นหา Product ด้วย Keyword :   **adidas**
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /product/productname/Adidas | Search by Name | "Adidas"| JSON  |
+GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
 ```json
 [
     {
