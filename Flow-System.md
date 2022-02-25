@@ -2,7 +2,7 @@
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
+GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSON |
 
 <details>
   <summary>RequestSignIn</summary>
@@ -32,12 +32,15 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
  ```  
 </details>
 
+##### กรณีไม่พบ Customer 
+
+
 <details>
   <summary>Customer Not Found!!!</summary>
        ` User not found  `
 </details>
 
-
+***
 #### 2. การค้นหา Product  
  
 <details>
@@ -104,7 +107,7 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)||
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /product/productname/Adidas | Search by Name | "Adidas"||
+GET| /product/productname/Adidas | Search by Name | "Adidas"| JSON  |
 ```json
 [
     {
@@ -127,7 +130,7 @@ GET| /product/productname/Adidas | Search by Name | "Adidas"||
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /product/1| Show Product Details | 1 ||
+GET| /product/1| Show Product Details | 1 | JSON |
 
 <details>
   <summary>Result  </summary>
@@ -148,11 +151,13 @@ GET| /product/1| Show Product Details | 1 ||
 </details>
 Product not found
 
+***
+
 #### 3. Add to Cart
  > ##### เพิ่มสินค้าลงตะกร้า
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-POST| /cart| add new product to cart |   ||
+POST| /cart| add new product to cart | JSON   | JSON |
 
 <details>
   <summary>Input Cart</summary>
@@ -190,6 +195,8 @@ GET| /cart/{customerid}| show cart | 1  ||
  ```
   
 </details> 
+
+***
 
 #### 4. Payment
  > ##### Payment Type
