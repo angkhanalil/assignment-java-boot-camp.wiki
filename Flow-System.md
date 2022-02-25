@@ -202,3 +202,35 @@ GET| /cart/{customerid}| show cart | 1  ||
  > ##### Payment Type
 1. Credit Card 
 2. Rabbit Line Pay
+
+
+***
+
+#### 5. การ Confirm Order
+
+| Method  | URL  | Description | Input | Output |
+|-------------| ------------- | ------------- | ------------- | ------------- |
+POST| /order| confirm order | JSON  ||
+
+<details>
+  <summary>JSON Input for Confirm Order</summary>
+
+ ```json
+  {
+    "userid":1,
+    "netam":2500.00,
+    "paymenttype":"credit",
+"shippingaddress":"",
+"requestCustomerOrderItemList" : [
+    {
+        "productid" :1,
+        "price":1500,
+        "qty" : 1
+    }
+  ]
+  }
+ ``` 
+</details>
+
+##### Confirm Success 
+ `Success`
