@@ -171,10 +171,10 @@ POST| /cart| add new product to cart |   ||
  > ##### แสดงตะกร้าสินค้า
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /cart| show cart |   ||
+GET| /cart/{customerid}| show cart | 1  ||
 
 <details>
-  <summary>Input Cart</summary>
+  <summary>Show Cart Details</summary>
  
  ```json
 [
