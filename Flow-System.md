@@ -121,6 +121,8 @@ GET| /product/productname/Adidas | Search by Name | "Adidas"||
     }
 ]
 ```
+{productname} not found
+
  >  ##### Show Product Detail ด้วย Id :   **1**
 
 | Method  | URL  | Description | Input | Output |
@@ -144,7 +146,7 @@ GET| /product/1| Show Product Details | 1 ||
  ```
   
 </details>
-
+Product not found
 
 #### 3. Add to Cart
  > ##### เพิ่มสินค้าลงตะกร้า
