@@ -147,5 +147,14 @@ GET| /product/1| Show Product Details | 1 ||
 
 
 #### 3. Add to Cart
+ > ##### เพิ่มสินค้าลงตะกร้า
+| Method  | URL  | Description | Input | Output |
+|-------------| ------------- | ------------- | ------------- | ------------- |
+POST| /cart| add new product to cart |   ||
 
-  
+ > ##### แสดงตะกร้าสินค้า
+| Method  | URL  | Description | Input | Output |
+|-------------| ------------- | ------------- | ------------- | ------------- |
+GET| /cart| show cart |   ||
+
+
