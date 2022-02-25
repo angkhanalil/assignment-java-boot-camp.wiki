@@ -154,10 +154,42 @@ Product not found
 |-------------| ------------- | ------------- | ------------- | ------------- |
 POST| /cart| add new product to cart |   ||
 
+<details>
+  <summary>Input Cart</summary>
+ 
+ ```json
+{
+"cartid":"",
+"userid":1,
+"itemid": "2",
+"itemqty" : 1
+}
+ ```
+  
+</details> 
+
  > ##### แสดงตะกร้าสินค้า
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /cart| show cart |   ||
+
+<details>
+  <summary>Input Cart</summary>
+ 
+ ```json
+[
+    {
+        "cartid": 1,
+        "customerid": 1,
+        "productid": 1,
+        "itemqty": 1,
+        "productname": "adidas ORIGINALS Stan Smith Shoes Women White",
+        "price": 1792.0
+    } 
+]
+ ```
+  
+</details> 
 
 #### 4. Payment
  > ##### Payment Type
