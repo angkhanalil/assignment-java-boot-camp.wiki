@@ -157,4 +157,7 @@ POST| /cart| add new product to cart |   ||
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /cart| show cart |   ||
 
-
+#### 4. Payment
+ > ##### Payment Type
+1. Credit Card 
+2. Rabbit Line Pay
