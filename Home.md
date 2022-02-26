@@ -24,10 +24,10 @@ _การทำงาน_
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /customer/SignIn  | SignIn with Email |JSON| JSON |
-GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
+GET| /product/productname/adidas | Search Product by Name | "adidas"| JSON  |
 GET| /product/1| Show Product Details | 1 | JSON |
-POST| /cart| add new product to cart | JSON   | JSON |
-GET| /cart/{customerid}| show cart | 1  | JSON   |
-POST| /order| confirm order | JSON  ||
-POST| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON  |
-POST| /order/userid/1 | ดูข้อมูล Order ตาม customerid | 1 | JSON [ Ouput Order ]  |
+POST| /cart| Add new product to Basket | JSON   | JSON |
+GET| /cart/1| Show Data in Basket | 1  | JSON   |
+POST| /order| Confirm Order | JSON  ||
+GET| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON  |
+GET| /order/userid/1 | ดูข้อมูล Order ตาม customerid | 1 | JSON [ Ouput Order ]  |
