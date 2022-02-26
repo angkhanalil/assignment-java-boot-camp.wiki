@@ -26,7 +26,7 @@ _การทำงาน_
 GET| /customer/SignIn  | SignIn with Email |JSON| JSON |
 GET| /product/productname/adidas | Search Product by Name | "adidas"| JSON  |
 GET| /product/1| Show Product Details | 1 | JSON |
-POST| /cart| Add new product to Basket | JSON   | JSON |
+POST| /cart| Add new product to Basket | JSON   | message |
 GET| /cart/1| Show Data in Basket | 1  | JSON   |
 POST| /order| Confirm Order | JSON  | message |
 GET| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON  |
