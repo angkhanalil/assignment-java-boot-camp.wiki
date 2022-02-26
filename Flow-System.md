@@ -126,7 +126,7 @@ GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
     }
 ]
 ```
-##### กรณีไม่สินค้า จะแสดงข้อความ --> {productname} not found
+##### กรณีไม่มีสินค้า จะแสดงข้อความ --> {productname} not found
 
  >  ##### Show Product Detail ด้วย Id :   **1**
 ### URL 
@@ -181,6 +181,8 @@ POST| /cart| add new product to cart | JSON   | JSON |
  ```
   
 </details> 
+
+ **สินค้าได้ถูกเพิ่มเข้าไปยังตะกร้าสินค้าของคุณ**
 
  > ##### แสดงตะกร้าสินค้า โดยแสดงรายการสินค้าที่อยู่ในตะกร้าทั้งหมดของ Customer
 
