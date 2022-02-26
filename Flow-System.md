@@ -208,6 +208,7 @@ GET| /cart/{customerid}| show cart | 1  ||
   
 </details> 
 
+ 
 ***
 
 #### 4. Payment
