@@ -104,10 +104,12 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
 </details>
  
  > ##### ค้นหา Product ด้วย Keyword :   **adidas**
-
+### URL 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
+
+##### ผลลัพธ์ที่ได้จากการค้นหาสินค้าด้วย ketword : "adidas" 
 ```json
 [
     {
@@ -124,14 +126,17 @@ GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
     }
 ]
 ```
-{productname} not found
+##### กรณีไม่สินค้า จะแสดงข้อความ --> {productname} not found
 
  >  ##### Show Product Detail ด้วย Id :   **1**
+### URL 
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/1| Show Product Details | 1 | JSON |
 
+##### Click สินค้า 1 รายการโดยใช้รหัสสินค้า = **1** --> ["adidas ORIGINALS Stan Smith Shoes Women White" ]
+##### ผลลัพธ์ที่ได้จากการค้นหาสินค้าด้วยรหัสสินค้า = **1**  
 <details>
   <summary>Result  </summary>
  
@@ -149,7 +154,8 @@ GET| /product/1| Show Product Details | 1 | JSON |
  ```
   
 </details>
-Product not found
+
+##### กรณีไม่สินค้า จะแสดงข้อความ --> Product not found
 
 ***
 
