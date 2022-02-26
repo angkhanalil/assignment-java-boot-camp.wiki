@@ -161,12 +161,15 @@ GET| /product/1| Show Product Details | 1 | JSON |
 
 #### 3. Add to Cart
  > ##### เพิ่มสินค้าลงตะกร้า
+### URL
+
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 POST| /cart| add new product to cart | JSON   | JSON |
 
+##### เพิ่มสินค้าที่เลือกลงตะกร้าโดยให้รหัสสินค้า **1** และ จำนวนสินค้า **1** ชิ้น
 <details>
-  <summary>Input Cart</summary>
+  <summary>Ex. Input ที่ใช้ </summary>
  
  ```json
 {
@@ -179,7 +182,10 @@ POST| /cart| add new product to cart | JSON   | JSON |
   
 </details> 
 
- > ##### แสดงตะกร้าสินค้า
+ > ##### แสดงตะกร้าสินค้า โดยแสดงรายการสินค้าที่อยู่ในตะกร้าทั้งหมดของ Customer
+
+### URL 
+
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /cart/{customerid}| show cart | 1  ||
