@@ -165,7 +165,7 @@ GET| /product/1| Show Product Details | 1 | JSON |
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-POST| /cart| add new product to cart | JSON   | JSON |
+POST| /cart| add new product to cart | JSON   | message |
 
 ##### เพิ่มสินค้าที่เลือกลงตะกร้าโดยให้รหัสสินค้า **1** และ จำนวนสินค้า **1** ชิ้น
 <details>
@@ -182,7 +182,7 @@ POST| /cart| add new product to cart | JSON   | JSON |
   
 </details> 
 
- **สินค้าได้ถูกเพิ่มเข้าไปยังตะกร้าสินค้าของคุณ**
+##### กรณีเพิ่มสินค้าสำเร็จ จะแสดงข้อความ -->  `สินค้าได้ถูกเพิ่มเข้าไปยังตะกร้าสินค้าของคุณ` (HttpStatus 201)
 
  > ##### แสดงตะกร้าสินค้า โดยแสดงรายการสินค้าที่อยู่ในตะกร้าทั้งหมดของ Customer
 
@@ -190,7 +190,7 @@ POST| /cart| add new product to cart | JSON   | JSON |
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /cart/{customerid}| show cart | 1  ||
+GET| /cart/{customerid}| show cart | 1  | JSON |
 
 <details>
   <summary>Show Cart Details</summary>
@@ -227,25 +227,33 @@ GET| /cart/{customerid}| show cart | 1  ||
 |-------------| ------------- | ------------- | ------------- | ------------- |
 POST| /order| confirm order | JSON  ||
 
+##### พร้อมใส่ Shipping Address 
 <details>
-  <summary>JSON Input for Confirm Order</summary>
+  <summary>JSON Input for Confirm Order </summary>
 
  ```json
-  {
-    "userid":1,
-    "netam":2500.00,
-    "paymenttype":"credit",
-"shippingaddress":"",
-"requestCustomerOrderItemList" : [
+ {
+  "userid": 1,
+  "netam": 2500.00,
+  "paymenttype": "credit",
+  "shippingaddress": {
+    "addess": "98 พระราม3",
+    "provice": "กทม",
+    "city": "บางคอแหลม",
+    "postcode": "10120",
+    "telephone": "0999999999",
+    "fullname": "test",
+    "email": ""
+  },
+  "requestCustomerOrderItemList": [
     {
-        "productid" :1,
-        "price":1500,
-        "qty" : 1
+      "productid": 1,
+      "price": 1500,
+      "qty": 1
     }
   ]
-  }
+}
  ``` 
 </details>
 
-##### Confirm Success 
- `Success`
+##### กรณี Confirm Success จะได้ผลลัพธ์เป็นข้อความ -->  `Success`
