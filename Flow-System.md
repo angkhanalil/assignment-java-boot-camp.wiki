@@ -257,3 +257,53 @@ POST| /order| confirm order | JSON  ||
 </details>
 
 ##### กรณี Confirm Success จะได้ผลลัพธ์เป็นข้อความ -->  `Success`
+
+ > ##### การดูข้อมูล Order 
+
+### URL
+
+| Method  | URL  | Description | Input | Output |
+|-------------| ------------- | ------------- | ------------- | ------------- |
+POST| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON  |
+POST| /order/userid/1 | ดูข้อมูล Order ตาม customerid | 1 | JSON [ Ouput Order ]  |
+
+<details>
+  <summary> Ouput Order </summary>
+
+ ```json
+  {
+    "orderid": "ABC",
+    "userid": 1,
+    "orderdate": "2022-02-26T17:22:21.042+00:00",
+    "netam": 2500.0,
+    "orderstatus": "confirm",
+    "paymenttype": "credit",
+    "paymentdate": null,
+    "shippingaddress": {
+        "id": 1,
+        "addess": "98 พระราม3",
+        "province": null,
+        "city": "บางคอแหลม",
+        "postcode": "10120",
+        "telephone": "0999999999",
+        "fullname": "test",
+        "customerid": 1,
+        "email": ""
+    },
+    "tracking": null,
+    "orderItem": [
+        {
+            "orderid": "ABC",
+            "productid": 1,
+            "price": 1500.0,
+            "qty": 1,
+            "transItem": 1
+        }
+    ],
+    "transOrder": 1
+}
+ ``` 
+</details>
+
+
+##### กรณีไม่พบข้อมูล จะได้ผลลัพธ์เป็นข้อความ -->  `Order Not Found.`
