@@ -165,7 +165,7 @@ GET| /product/1| Show Product Details | 1 | JSON |
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-POST| /cart| add new product to cart | JSON   | message |
+POST| /cart| Add new product to Basket | JSON   | message |
 
 ##### เพิ่มสินค้าที่เลือกลงตะกร้าโดยให้รหัสสินค้า **1** และ จำนวนสินค้า **1** ชิ้น
 <details>
@@ -190,7 +190,7 @@ POST| /cart| add new product to cart | JSON   | message |
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-GET| /cart/{customerid}| show cart | 1  | JSON |
+GET| /cart/1| Show Data in Basket | 1  | JSON |
 
 <details>
   <summary>Show Cart Details</summary>
@@ -264,8 +264,8 @@ POST| /order| confirm order | JSON  ||
 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
-POST| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON  |
-POST| /order/userid/1 | ดูข้อมูล Order ตาม customerid | 1 | JSON [ Ouput Order ]  |
+POST| /order/orderid/ABC | ดูข้อมูล Order ตามเลขที่ Order | ABC (เลขที่ Order)  | JSON[ Ouput Order ]  |
+POST| /order/userid/1 | ดูข้อมูล Order ตาม customerid | 1 | JSON   |
 
 <details>
   <summary> Ouput Order </summary>
