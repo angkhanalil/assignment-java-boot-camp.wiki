@@ -42,11 +42,10 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
   <summary>Products ประกอบด้วย</summary>
  
   ```json
- [
+[
   {
     "productid": 1,
     "price": 1792.0,
-    "sellprice": null,
     "productDetails": "Despite their history on the tennis courts, you don't need a racket and short shorts to appreciate the clean-cut style of the adidas Stan Smith trainer.",
     "brand": "adidas",
     "productName": "adidas ORIGINALS Stan Smith Shoes Women White",
@@ -56,7 +55,6 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
   {
     "productid": 2,
     "price": 2576.0,
-    "sellprice": null,
     "productDetails": "Continue the NMD legacy in these adidas NMD_R1 Shoes",
     "brand": "adidas",
     "productName": "adidas ORIGINALS NMD_R1",
@@ -66,7 +64,6 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
   {
     "productid": 3,
     "price": 603.0,
-    "sellprice": null,
     "productDetails": "Nike Unisex Sportswear Tie-Dye Bucket Hat - Black",
     "brand": "Nike",
     "productName": "Nike Unisex Sportswear Tie-Dye Bucket Hat - Black",
@@ -76,7 +73,6 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
   {
     "productid": 4,
     "price": 2160.0,
-    "sellprice": null,
     "productDetails": " MARK GONZALES  รุ่น ANGEL WAPPEN LONG SLEEVE T-SHIRT",
     "brand": "ALAND",
     "productName": "ALAND เสื้อ MARK GONZALES รุ่น ANGEL WAPPEN LONG SLEEVE T-SHIRT",
@@ -86,7 +82,6 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
   {
     "productid": 5,
     "price": 2750.0,
-    "sellprice": null,
     "productDetails": "3.3 FIELD TRIP, ANOTHER A, AGOOD, FENNEC, BAD IN BAD, BAGGU, CHUCK, CLOTTY",
     "brand": "ALAND",
     "productName": "ALAND เสื้อ BAD IN BAD รุ่น FAT LOGO SWEAT SHIRT KNIT PULL OVER",
