@@ -218,7 +218,7 @@ GET| /cart/1| Show Data in Basket | 1  | JSON |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 POST| /order| confirm order | JSON  ||
 
-##### พร้อมใส่ Shipping Address 
+##### พร้อมใส่ Shipping Address (กรณีเป็นที่อยู่ใหม่ไม่เคยมีในระบบ)
 ##### `_เมื่อ Confirm Order แล้วระบบทำการ Generate Order Id โดยในที่นี้ให้เป็น ABC_`
 <details>
   <summary>JSON Input for Confirm Order </summary>
