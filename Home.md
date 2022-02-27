@@ -5,6 +5,15 @@ _การทำงาน_
 
  1. ลูกค้าทำการ SignIn เข้าใช้งานด้วย email และ password ที่กำหนด [see](https://github.com/angkhanalil/assignment-java-boot-camp/wiki/Flow-System#1-login-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-username-abcgmailcom-password-1234)
  2. ลูกค้าทำการค้นหาสินค้าที่ต้องการ [see](https://github.com/angkhanalil/assignment-java-boot-camp/wiki/Flow-System#2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2-product)
+
+| Product Id | Product Name  | Price| Brand 
+|-------------| ------------- | ------------- | ------------- | 
+1| adidas ORIGINALS Stan Smith Shoes Women White  | 1792.0 |adidas| 
+2| adidas ORIGINALS NMD_R1  | 2576.0 |adidas| 
+3| Nike Unisex Sportswear Tie-Dye Bucket Hat - Black  | 603.0 |Nike| 
+4| ALAND เสื้อ MARK GONZALES รุ่น ANGEL WAPPEN LONG SLEEVE T-SHIRT | 2160.0 |ALAND| 
+5| ALAND เสื้อ BAD IN BAD รุ่น FAT LOGO SWEAT SHIRT KNIT PULL OVER | 2750.0 |ALAND| 
+
  3. คลิกเลือกสินค้าเพื่อดูข้อมูลเพิ่มเติม [see](https://github.com/angkhanalil/assignment-java-boot-camp/wiki/Flow-System#show-product-detail-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-id----1)
  4. ลูกค้าเพิ่มสินค้าลงในตะกร้า [see](https://github.com/angkhanalil/assignment-java-boot-camp/wiki/Flow-System#3-add-to-cart)
  5. ลูกค้า Confirm Order พร้อมใส่ข้อมูล Payment และที่อยู่ในการจัดส่ง (Shipping Address) [see](https://github.com/angkhanalil/assignment-java-boot-camp/wiki/Flow-System#5-%E0%B8%81%E0%B8%B2%E0%B8%A3-confirm-order)
