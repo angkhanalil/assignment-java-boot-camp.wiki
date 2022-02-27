@@ -209,7 +209,7 @@ GET| /cart/1| Show Data in Basket | 1  | JSON |
 1. Credit Card 
 2. Rabbit Line Pay
 
-
+##### `no implement!!`
 ***
 
 #### 5. การ Confirm Order
