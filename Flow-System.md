@@ -99,12 +99,13 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
 </details>
  
  > ##### ค้นหา Product ด้วย Keyword :   **adidas**
+
 ### URL 
 | Method  | URL  | Description | Input | Output |
 |-------------| ------------- | ------------- | ------------- | ------------- |
 GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
 
-##### ผลลัพธ์ที่ได้จากการค้นหาสินค้าด้วย ketword : "adidas" 
+##### ผลลัพธ์ที่ได้จากการค้นหาสินค้าด้วย keyword : "adidas"  
 ```json
 [
     {
