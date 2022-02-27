@@ -32,14 +32,9 @@ GET| /customer/SignIn  | SignIn with Email |[RequestSignIn](#RequestSignIn)| JSO
  ```  
 </details>
 
-##### กรณีไม่พบ Customer 
 
-
-<details>
-  <summary>Customer Not Found!!!</summary>
-       ` User not found  `
-</details>
-
+##### กรณีไม่พบข้อมูล จะได้ผลลัพธ์เป็นข้อความ -->  `User not found.`
+ 
 ***
 #### 2. การค้นหา Product  
  
@@ -125,8 +120,8 @@ GET| /product/productname/adidas | Search by Name | "adidas"| JSON  |
         "sellprice": 2576.0
     }
 ]
-```
-##### กรณีไม่มีสินค้า จะแสดงข้อความ --> {productname} not found
+``` 
+##### กรณีไม่มีสินค้า จะแสดงข้อความ -->  `{productname} not found.`
 
  >  ##### Show Product Detail ด้วย Id :   **1**
 ### URL 
@@ -154,8 +149,8 @@ GET| /product/1| Show Product Details | 1 | JSON |
  ```
   
 </details>
-
-##### กรณีไม่สินค้า จะแสดงข้อความ --> Product not found
+ 
+##### กรณีไม่มีสินค้า จะแสดงข้อความ -->  `Product not found`
 
 ***
 
